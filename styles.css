@@ -110,13 +110,19 @@ button:focus-visible {
   position: sticky;
   z-index: 10;
   top: 0;
-  display: flex;
   min-height: 76px;
-  align-items: center;
-  justify-content: space-between;
   border-bottom: 1px solid var(--line);
   background: color-mix(in srgb, var(--page) 88%, transparent);
   backdrop-filter: blur(18px);
+}
+
+.site-header-inner {
+  display: flex;
+  width: min(1120px, calc(100% - 48px));
+  min-height: inherit;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .brand,
@@ -892,6 +898,10 @@ p {
     min-height: 68px;
   }
 
+  .site-header-inner {
+    width: min(680px, calc(100% - 36px));
+  }
+
   .site-nav {
     gap: 16px;
     font-size: 0.76rem;
@@ -959,6 +969,10 @@ p {
 
   .site-header {
     min-height: 64px;
+  }
+
+  .site-header-inner {
+    width: calc(100% - 32px);
     gap: 12px;
   }
 
